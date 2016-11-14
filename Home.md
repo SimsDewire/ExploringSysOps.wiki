@@ -7,3 +7,4 @@ This repository is the VR-side of the monitoring system.
  * Unreal plugin, UnrealJS
  * Visual studio
 
+For UnrealJS plugin documentation see: [UnrealJS documentation](https://github.com/SimsDewire/ExploringSysOps/wiki/UnrealJS-documentation)
